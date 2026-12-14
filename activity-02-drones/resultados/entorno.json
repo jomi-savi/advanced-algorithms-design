@@ -1,0 +1,19 @@
+{
+  "python": "3.14.6 (main, Jun 15 2026, 11:36:54) [GCC 16.1.1 20260430]",
+  "plataforma": "Linux-7.2.15-valve1-nofrl-1-neptune-72-g904927b2f2ed-x86_64-with-glibc2.43",
+  "procesador": "",
+  "replicas_memoria_por_algoritmo_instancia": 1,
+  "parametros": {
+    "instancias": [
+      "instances/N10.json",
+      "instances/N15.json",
+      "instances/N20.json",
+      "instances/N25.json"
+    ],
+    "replicas": 5,
+    "limite": 10000,
+    "iteraciones": 100,
+    "semilla": 42,
+    "salida": "resultados"
+  }
+}
